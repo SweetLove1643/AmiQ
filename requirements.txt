@@ -1,0 +1,5 @@
+# Core
+python-dotenv>=1.0.0
+
+# Optional LLM integrations
+openai>=1.0.0
