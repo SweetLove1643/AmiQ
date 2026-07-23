@@ -13,5 +13,5 @@ class CLI:
                 print("Goodbye!")
                 break
             response = self.brain.process(user_input)
-            # print(f"AmiQ: {response}\n")
-            print(f"{response}\n")
+            print(f"AmiQ: {response}\n")
+            # print(f"{response}\n")

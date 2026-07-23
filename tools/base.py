@@ -2,7 +2,8 @@ from abc import ABC, abstractmethod
 
 
 class BaseTool(ABC):
-    name: str = "tool"
+    name: str
+    description: str
 
     @abstractmethod
     def execute(self, input_text: str) -> str:

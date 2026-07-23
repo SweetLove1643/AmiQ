@@ -48,21 +48,11 @@ class QwenProvider(LLMProvider):
 
     def generate(
         self,
-        history: list[dict[str, str]],
-        prompt: str,
-        system_prompt: str = "You are a helpful assistant.",
+        messages = list[dict],
         max_new_tokens: int = 256,
     ) -> str:
 
-        try:
-            messages = (
-                [{"role": "system", "content": system_prompt}]
-                + [{"role": m.role, "content": m.content} for m in history]
-                + [{"role": "user", "content": prompt}]
-            )
-
-            print(messages)
-
+        try:          
             text = self.tokenizer.apply_chat_template(
                 messages,
                 tokenize=False,
